@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Graph Library
 
 Библиотека для работы с графами на Java.
@@ -16,3 +17,6 @@
 Graph graph = new DirectedGraph();
 graph.addEdge(0, 1, 5);
 List<Integer> dfsResult = GraphAlgorithms.dfs(graph, 0);
+=======
+# Task_01
+>>>>>>> 7959340cb80ebe18f6d016a97ab4d89018eefbd8
